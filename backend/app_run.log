@@ -118,3 +118,8 @@ Hibernate:
             r1_0.check_in_date<? 
             and r1_0.check_out_date>?
         )
+2026-02-18T00:29:00.438+05:30  INFO 40572 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-18T00:29:00.452+05:30  INFO 40572 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-18T00:29:00.512+05:30  INFO 40572 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
